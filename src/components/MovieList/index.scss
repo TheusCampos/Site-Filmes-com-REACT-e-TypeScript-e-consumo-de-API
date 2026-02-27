@@ -1,0 +1,58 @@
+.movie-list-container {
+    width: 100%;
+    padding: 20px 4%;
+
+    .section-title {
+        font-size: 1.5rem;
+        color: #fff;
+        margin-bottom: 16px;
+        font-weight: 600;
+    }
+
+    .loading {
+        color: #888;
+        padding: 20px;
+    }
+}
+
+.movie-list {
+    list-style: none;
+    
+    &.row {
+        display: flex;
+        gap: 16px;
+        overflow-x: auto;
+        padding-bottom: 16px;
+        scroll-behavior: smooth;
+
+        &::-webkit-scrollbar {
+            height: 8px;
+        }
+
+        &::-webkit-scrollbar-track {
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 4px;
+        }
+
+        &::-webkit-scrollbar-thumb {
+            background: rgba(255, 255, 255, 0.3);
+            border-radius: 4px;
+        }
+
+        &::-webkit-scrollbar-thumb:hover {
+            background: rgba(255, 255, 255, 0.5);
+        }
+    }
+
+    &.grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+        gap: 24px;
+        padding-bottom: 40px;
+
+        @media (max-width: 768px) {
+            grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+            gap: 16px;
+        }
+    }
+}
